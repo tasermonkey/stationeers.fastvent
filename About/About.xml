@@ -6,30 +6,47 @@
   <Version>1.0.0</Version>
   <!-- Steam description, with Steam's markup -->
   <Description>[h1]Fast Vent[/h1]
-This is a Plugin Mod. It requires BepInEx with the StationeersLaunchPad plugin: https://github.com/StationeersLaunchPad/StationeersLaunchPad
+A Stationeers mod that adds two vents:
 
-I have made enough airlocks now.  So I wanted something that can make the 1x1x1 airlock I make all the time fast, so that I don't need patience.
-So these two vents allows us to make the same setup as before, just replace the original Active Vent and passive vent with these two new vents.  
+The [b]Fast Vent[/b] and the [b]Pressure Relief Vent[/b].  I made these vents to make my airlock not take as much time to pressurize or depressurize.
 
-[b]What this mod adds[/b]
-[list]
-[*] The [b]Fast Vent[/b]: an Active Vent that moves gas several times faster, inward and outward. It looks and works like the Active Vent: same modes, pressure settings and power draw. In a room bigger than one grid, it also pulls from and fills the cells open to it, like the large Powered Vent.
-[*] The [b]Pressure Relief Vent[/b]: a Passive Vent that only lets gas out of its pipe above 5 MPa, and then only the gas above 5 MPa, so the pipe is held at 5 MPa. Gas from the room flows into the pipe as through a Passive Vent. It holds as much gas as an in-line Small Tank.
-[*] Their kits, printed in the Hydraulic Pipe Bender for the same materials as the vanilla vents' kits.
-[/list]
-
-[b]The Fast Vent's multiplier[/b]
-The vent's [b]Setting[/b] is how many times faster it is: 1 to 20, 5 when built. Set it with a Logic Writer or a chip ([i]s d0 Setting 10[/i]). Its tooltip shows the current multiplier.
-
+Needs BepInEx with [url=https://github.com/StationeersLaunchPad/StationeersLaunchPad]StationeersLaunchPad[/url].
 In multiplayer every player needs the mod.
+
+[h2]Fast Vent[/h2]
+This vent has a setting which can make it move air inward or outward at 1..20 times the amount of a normal vent, however, has the size of the Active Vent.
+
+[h2]Pressure Relief Vent[/h2]
+This vent holds air inside of it up to 5 MPa.  It contains an internal volume the same as a Small Inline tank.  This way it fits nicely in a 1x1x1 small airlock, and can speed up the pressurization process, since active vents (including the [b]Fast Vent[/b]) work faster when the pipes have enough air in them.  This vent looks like the passive vent, but acts like a pressure relief valve set to 5MPa.  So when the active vent sucks air, it can suck in air through the valve.  But then when the active vent puts air back into the pipes, the air will stay in the pipe until it reaches 5MPa.
+
+I imagine this vent can be useful in other places, but I limited it to holding 5MPa so that I won't feel the urge to use it in many other atmospherics in the game.
+
+[h2]Attribution[/h2]
+A bit of usage of AI was used during the production of this mod, since this was my first mod I made that added a real new device, and completely on my own (not modding someone else's mod).
+
+I basically had it write most of the code, with me complaining to it a bunch.  I then made some minor tweaks to it to get it well enough for me.
   </Description>
   <!-- In-game description, with TextMeshPro tags -->
   <InGameDescription><![CDATA[<size="30"><color=#ffa500>Fast Vent</color></size>
-Adds the Fast Vent: an Active Vent that moves gas several times faster, inward and outward. Its Setting is the multiplier: 1 to 20, 5 when built. Set it with a Logic Writer or a chip (s d0 Setting 10). In a room bigger than one grid, it also pulls from and fills the cells open to it, like the large Powered Vent.
+A Stationeers mod that adds two vents:
 
-Adds the Pressure Relief Vent: a Passive Vent that only lets gas out of its pipe above 5 MPa, and then only the gas above 5 MPa. Gas from the room flows into the pipe as through a Passive Vent. It holds as much gas as an in-line Small Tank.
+The <b>Fast Vent</b> and the <b>Pressure Relief Vent</b>.  I made these vents to make my airlock not take as much time to pressurize or depressurize.
 
-Both kits are printed in the Hydraulic Pipe Bender.
+Needs BepInEx with StationeersLaunchPad (https://github.com/StationeersLaunchPad/StationeersLaunchPad).
+In multiplayer every player needs the mod.
+
+<size="24"><color=#ffa500>Fast Vent</color></size>
+This vent has a setting which can make it move air inward or outward at 1..20 times the amount of a normal vent, however, has the size of the Active Vent.
+
+<size="24"><color=#ffa500>Pressure Relief Vent</color></size>
+This vent holds air inside of it up to 5 MPa.  It contains an internal volume the same as a Small Inline tank.  This way it fits nicely in a 1x1x1 small airlock, and can speed up the pressurization process, since active vents (including the <b>Fast Vent</b>) work faster when the pipes have enough air in them.  This vent looks like the passive vent, but acts like a pressure relief valve set to 5MPa.  So when the active vent sucks air, it can suck in air through the valve.  But then when the active vent puts air back into the pipes, the air will stay in the pipe until it reaches 5MPa.
+
+I imagine this vent can be useful in other places, but I limited it to holding 5MPa so that I won't feel the urge to use it in many other atmospherics in the game.
+
+<size="24"><color=#ffa500>Attribution</color></size>
+A bit of usage of AI was used during the production of this mod, since this was my first mod I made that added a real new device, and completely on my own (not modding someone else's mod).
+
+I basically had it write most of the code, with me complaining to it a bunch.  I then made some minor tweaks to it to get it well enough for me.
 ]]></InGameDescription>
   <ChangeLog>v1.0.0
 - First version
